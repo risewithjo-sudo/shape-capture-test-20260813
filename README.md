@@ -1,1 +1,3 @@
-# shape-capture-test-20260813
+# Shape Capture Test
+
+Disposable repository for REST API response-shape captures.
